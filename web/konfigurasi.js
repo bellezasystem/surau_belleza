@@ -8,7 +8,7 @@ window.KONFIGURASI = {
 
   // imej/qr-bayaran.jpg milik akaun ini. QR hanya dipapar jika no. akaun dalam
   // Tetapan masih sama, supaya QR lama tidak kekal selepas akaun ditukar.
-  akaunQr: '',
+  akaunQr: '0200241100165522',
 
   // Telefon pertanyaan penaja, dipaparkan selepas hantar dan dalam resit.
   telefon: [
