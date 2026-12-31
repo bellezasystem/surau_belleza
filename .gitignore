@@ -1,0 +1,5 @@
+# Kunci rahsia tidak boleh masuk ke repo
+*adminsdk*.json
+*service-account*.json
+.env*
+.firebase/

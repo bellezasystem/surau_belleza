@@ -1,0 +1,17 @@
+{
+  "id": "/admin",
+  "name": "Admin Surau Belleza",
+  "short_name": "Admin Surau",
+  "lang": "ms",
+  "start_url": "/admin",
+  "scope": "/admin",
+  "display": "standalone",
+  "background_color": "#06402b",
+  "theme_color": "#06402b",
+  "icons": [
+    { "src": "imej/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "imej/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "imej/icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "imej/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

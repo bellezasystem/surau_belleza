@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Surau Belleza Garden Homes: Tajaan Ihya Ramadhan</title>
+<meta name="description" content="Taja Program Ihya Ramadhan di Surau Belleza Garden Homes. RM100 satu lot.">
+<link rel="icon" href="imej/favicon.png">
+<link rel="apple-touch-icon" href="imej/apple-touch-icon.png">
+<link rel="manifest" href="penaja.webmanifest">
+<meta name="theme-color" content="#06402b">
+<link rel="stylesheet" href="gaya.css">
+</head>
+<body>
+<p class="demo" id="demo" hidden>Mod demo: data contoh, disimpan dalam pelayar ini sahaja. Jangan buat bayaran sebenar.</p>
+<header class="jalur kepalaBiru">
+  <div class="jenama"><img src="imej/logo.png" alt=""><span>Tajaan Ihya Ramadhan</span><button type="button" class="pautan" id="pasang" hidden>Pasang di skrin utama</button></div>
+  <h1>Surau Belleza Garden Homes</h1>
+  <p class="ajakan">Tajaan Program Ihya Ramadhan 2027</p>
+  <p class="pengenalan">Setiap hari memerlukan RM1,300 untuk juadah berbuka, moreh dan program Ihya Ramadhan yang lain yang dibahagikan kepada 13 lot. Satu lot RM100, dan anda boleh menaja lebih daripada satu.</p>
+</header>
+<main class="jalur dua">
+  <section aria-labelledby="tk">
+    <h2 id="tk">1. Pilih tarikh</h2>
+    <p class="lembut" id="julat"></p>
+    <div class="kalendar" id="kalendar"><p class="lembut memuat">Memuatkan kalendar…</p></div>
+    <p class="lembut kecil">Lot yang sedang disemak turut dikira sebagai telah ditempah.</p>
+  </section>
+  <section class="panel" id="panel" aria-live="polite">
+    <div id="belum"><h2>2. Lengkapkan tajaan</h2><p class="lembut">Pilih satu tarikh pada kalendar untuk mula.</p></div>
+    <form id="borang" hidden novalidate>
+      <h2 id="tarikhPilih" tabindex="-1"></h2>
+      <p class="lembut" id="baki"></p>
+      <label for="lot">Berapa lot?</label>
+      <div class="lot">
+        <button type="button" id="tolak" aria-label="Kurangkan lot">−</button>
+        <input id="lot" type="number" inputmode="numeric" min="1" value="1">
+        <button type="button" id="tambah" aria-label="Tambah lot">+</button>
+        <button type="button" id="semua" class="pautan">Taja semua baki</button>
+      </div>
+      <p class="jumlah"><span>Jumlah tajaan</span><strong id="jumlah"></strong></p>
+      <h3>Maklumat penaja</h3>
+      <label for="nama">Nama penuh</label>
+      <input id="nama" autocomplete="name" maxlength="100">
+      <label for="telefon">No. telefon</label>
+      <input id="telefon" type="tel" autocomplete="tel" maxlength="20" placeholder="012-345 6789">
+      <label for="emel">E-mel (pilihan)</label>
+      <input id="emel" type="email" autocomplete="email" maxlength="100">
+      <label for="catatan">Catatan (pilihan)</label>
+      <textarea id="catatan" rows="2" maxlength="300" placeholder="Contoh: tajaan bagi pihak arwah ibu"></textarea>
+      <h3>Bayaran</h3>
+      <div class="bank" id="bank"></div>
+      <div class="qr" id="qr" hidden>
+        <img src="imej/qr-bayaran.jpg" loading="lazy" alt="Kod QR DuitNow Surau Belleza Garden Homes">
+        <div><p>Atau imbas QR ini dengan app bank anda dan masukkan jumlah <b id="jumlahQr"></b>.</p>
+        <p class="lembut kecil">Guna telefon yang sama? Simpan QR, kemudian pilih gambar itu dalam menu imbas QR app bank.</p>
+        <a class="butang" href="imej/qr-bayaran.jpg" download="QR-Surau-Belleza.jpg">Simpan QR</a></div>
+      </div>
+      <label for="slip" class="muat" id="labelSlip">Muat naik slip bank</label>
+      <input id="slip" type="file" accept="image/*,application/pdf" class="sorok">
+      <img id="pratonton" alt="Pratonton slip" hidden>
+      <p class="ralat" id="ralat" role="alert" hidden></p>
+      <button class="utama" id="hantar">Hantar tajaan</button>
+      <p class="lembut kecil">Maklumat anda hanya dilihat oleh admin surau untuk urusan tajaan ini.</p>
+    </form>
+    <div id="siap" hidden></div>
+  </section>
+</main>
+<script src="pasang.js"></script>
+<script src="konfigurasi.js"></script>
+<script src="teras.js"></script>
+<script src="data.js"></script>
+<script src="penaja.js"></script>
+</body>
+</html>

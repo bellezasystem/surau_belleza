@@ -1,0 +1,28 @@
+# Terbit web ke Firebase Hosting setiap kali push ke main.
+# Perlu rahsia GitHub FIREBASE_SERVICE_ACCOUNT (isi fail kunci JSON).
+# firestore.rules tidak diterbitkan di sini: tampal di Firebase Console.
+name: Terbit web
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  terbit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      ADA_KUNCI: ${{ secrets.FIREBASE_SERVICE_ACCOUNT != '' }}
+    steps:
+      - uses: actions/checkout@v5
+        if: env.ADA_KUNCI == 'true'
+      - uses: FirebaseExtended/action-hosting-deploy@v0
+        if: env.ADA_KUNCI == 'true'
+        with:
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          projectId: tajaan-ihya-ramadhan-belleza
+          channelId: live
+      - name: Kunci belum ditetapkan
+        if: env.ADA_KUNCI != 'true'
+        run: echo "::warning::Rahsia FIREBASE_SERVICE_ACCOUNT belum ditetapkan; web tidak diterbitkan."

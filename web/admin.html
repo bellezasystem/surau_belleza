@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Admin Surau Belleza</title>
+<link rel="icon" href="imej/favicon.png">
+<link rel="apple-touch-icon" href="imej/apple-touch-icon.png">
+<link rel="manifest" href="admin.webmanifest">
+<meta name="theme-color" content="#06402b">
+<link rel="stylesheet" href="gaya.css">
+</head>
+<body>
+<p class="demo" id="demo" hidden>Mod demo: data contoh, disimpan dalam pelayar ini sahaja. <button type="button" class="pautan" id="setSemula">Set semula data demo</button></p>
+<main class="jalur" id="log" hidden>
+  <form class="panel masuk" id="borangMasuk">
+    <img src="imej/logo.png" alt="Surau Belleza Garden Homes" width="72">
+    <h1>Admin Surau Belleza</h1>
+    <div id="medanMasuk">
+      <label for="emel">E-mel</label><input id="emel" type="email" autocomplete="username">
+      <label for="kata">Kata laluan</label><input id="kata" type="password" autocomplete="current-password">
+    </div>
+    <p class="ralat" id="ralatMasuk" role="alert" hidden></p>
+    <button class="utama" id="butangMasuk">Log masuk</button>
+  </form>
+</main>
+<div id="app" hidden>
+  <header class="jalur kepalaBiru atas">
+    <div class="jenama"><img src="imej/logo.png" alt=""><span>Admin Surau Belleza</span><button type="button" class="pautan" id="pasang" hidden>Pasang di skrin utama</button></div>
+    <button type="button" class="pautan" id="keluar">Log keluar</button>
+    <nav id="nav" aria-label="Menu admin"></nav>
+  </header>
+  <main class="jalur" id="kandungan"></main>
+</div>
+<dialog id="dialog" aria-labelledby="dTajuk"></dialog>
+<script src="pasang.js"></script>
+<script src="konfigurasi.js"></script>
+<script src="teras.js"></script>
+<script src="data.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>
