@@ -11,7 +11,7 @@ img{max-width:100%}
 .kepalaBiru h1{font-size:clamp(30px,4.6vw,48px);max-width:28ch;margin:20px 0 12px}
 .pengenalan{max-width:60ch;font-size:17px;color:#cfeadd;margin:0}
 .jenama{display:flex;align-items:center;gap:12px;font-weight:600}
-.jenama img{width:44px;height:44px;object-fit:contain;background:#fff;border-radius:50%;padding:3px}
+.jenama img{width:60px;height:60px;object-fit:contain;background:#fff;border-radius:50%;padding:3px}
 .demo{background:var(--emas);color:#1d1600;margin:0;padding:8px 16px;text-align:center;font-weight:600;font-size:14px}
 .lembut{color:var(--teks2)}.kecil{font-size:14px}
 .ralat{color:var(--bahaya);font-weight:600}
